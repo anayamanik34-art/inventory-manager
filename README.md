@@ -34,3 +34,7 @@ Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-f
 ## Business value
 
 A shared view of stock movements, low-stock items, and product costs helps small operators review inventory and understand gross profit without maintaining several separate records.
+
+## Use the app
+
+Open the live app above and start with the demo shop. Use the browser's install option to add the PWA to a supported device.
