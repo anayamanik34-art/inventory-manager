@@ -24,3 +24,13 @@ JavaScript, HTML and CSS · service worker for offline use · hosted on GitHub P
 ---
 
 Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses.
+
+## Screenshots
+
+- [Inventory dashboard](appsumo-media/1-dashboard.png)
+- [Product list](appsumo-media/2-products.png)
+- [Profit reports](appsumo-media/5-profit-reports.png)
+
+## Business value
+
+A shared view of stock movements, low-stock items, and product costs helps small operators review inventory and understand gross profit without maintaining several separate records.
